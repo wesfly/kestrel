@@ -1,7 +1,7 @@
 {
   description = "kestrel bevy dev shell";
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     rust-overlay.url = "github:oxalica/rust-overlay";
     rust-overlay.inputs.nixpkgs.follows = "nixpkgs";
     flake-utils.url = "github:numtide/flake-utils";
@@ -30,10 +30,10 @@
           libxkbcommon
           lua5_4
           wayland
-          xorg.libX11
-          xorg.libXcursor
-          xorg.libXi
-          xorg.libXrandr
+          libX11
+          libXcursor
+          libXi
+          libXrandr
           vulkan-loader
         ];
 
@@ -69,7 +69,7 @@
             elif [ -f /run/opengl-driver/share/vulkan/icd.d/nvidia.json ]; then
               export VK_ICD_FILENAMES=/run/opengl-driver/share/vulkan/icd.d/nvidia.json
             fi
-            echo "== bevy dev shell =="
+            echo "entering bevy dev shell..."
           '';
         };
       }
