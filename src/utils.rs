@@ -1,3 +1,7 @@
+//! # Utils
+//!
+//! Here are some crate utils, stretching from `Axis3D` all the way to `TransformLogger`.
+
 pub mod acceleration;
 
 use avian3d::dynamics::rigid_body::{AngularVelocity, LinearVelocity};
