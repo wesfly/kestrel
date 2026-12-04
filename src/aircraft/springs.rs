@@ -1,10 +1,11 @@
+use std::ops::DerefMut;
+
 use avian3d::{
     dynamics::rigid_body::forces::{Forces, ReadRigidBodyForces, WriteRigidBodyForces},
     physics_transform::Position,
     spatial_query::{SpatialQuery, SpatialQueryFilter},
 };
 use bevy::prelude::*;
-use std::ops::DerefMut;
 
 use crate::{
     aircraft::{
