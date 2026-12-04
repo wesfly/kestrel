@@ -8,6 +8,9 @@ use avian3d::dynamics::rigid_body::{AngularVelocity, LinearVelocity};
 use bevy::prelude::*;
 use serde::Deserialize;
 
+pub(crate) const METRES_TO_FEET: f32 = 3.28084;
+pub(crate) const M_S_TO_KTS: f32 = 1.943844;
+
 #[derive(Reflect, Deserialize, Debug, Default, PartialEq)]
 pub enum Axis3D {
     X,
