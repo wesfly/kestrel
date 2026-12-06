@@ -16,7 +16,7 @@ pub fn trigger_screenshot(
     keymap: Res<Keymap>,
 ) {
     if input.just_pressed(keymap.screenshot) {
-        let now = chrono::Local::now();
+        let now = sad_chrono::Local::now();
         let path = format!(".user/screenshots/screenshot-{:?}.png", now);
 
         commands

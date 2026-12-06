@@ -1,4 +1,4 @@
-#:schema https://www.schemastore.org/cargo.json
+# :schema https://www.schemastore.org/cargo.json
 
 [package]
 name = "kestrel"
@@ -37,7 +37,8 @@ bevy = {
   ]
 }
 big_space = { git = "https://github.com/wesfly/big_space" }
-chrono = "0.4.45"
+sad-chrono = "0.4.45"
+sad-chrono-tz = "0.10.4"
 dashmap = "6.2.1"
 futures = "0.3.33"
 image = { version = "0.25.10", features = ["default-formats", "rayon", "webp"] }
@@ -47,7 +48,6 @@ serde = "1.0.228"
 tokio = { version = "1.53.0", features = ["full"] }
 bevy_skein = "0.7.0"
 mlua = { version = "0.12.2", features = ["lua54", "serde", "send"] }
-chrono-tz = "0.10.4"
 lazy_static = "1.5.1"
 tzf-rs = "2.3.0"
 toml = "1.2.1"

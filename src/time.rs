@@ -1,8 +1,8 @@
 use crate::aircraft::Aircraft;
 use bevy::prelude::*;
-use chrono::{DateTime, Datelike, TimeDelta, Timelike, Utc};
-use chrono_tz::Tz;
 use lazy_static::lazy_static;
+use sad_chrono::{DateTime, Datelike, TimeDelta, Timelike, Utc};
+use sad_chrono_tz::Tz;
 use std::f32::consts::PI;
 use tzf_rs::DefaultFinder;
 
@@ -102,7 +102,7 @@ impl GameTime {
 
         let tz_name = finder.get_tz_name(aircraft.coord.lat as f64, aircraft.coord.lon as f64);
 
-        let parsed_tz: Tz = tz_name.parse().unwrap_or(chrono_tz::UTC);
+        let parsed_tz: Tz = tz_name.parse().unwrap_or(sad_chrono_tz::UTC);
 
         time.utc = time
             .utc
