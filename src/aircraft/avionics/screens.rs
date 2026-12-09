@@ -1,12 +1,7 @@
 // TODO: Add screen scripting
 
-use crate::{
-    EARTH_RADIUS, M_S_TO_KTS, METRES_TO_FEET,
-    aircraft::{Aircraft, alpha_deg},
-    input::ControlInputs,
-    settings::Settings,
-    time::GameTime,
-};
+use std::f32::consts::PI;
+
 use avian3d::{physics_transform::Position, prelude::LinearVelocity};
 use bevy::{
     asset::RenderAssetUsages,
@@ -17,7 +12,15 @@ use bevy::{
     render::render_resource::{Extent3d, TextureDimension, TextureFormat, TextureUsages},
 };
 use serde::Deserialize;
-use std::f32::consts::PI;
+
+use crate::{
+    EARTH_RADIUS,
+    aircraft::{Aircraft, alpha_deg},
+    input::ControlInputs,
+    settings::Settings,
+    time::GameTime,
+    utils::{M_S_TO_KTS, METRES_TO_FEET},
+};
 
 #[derive(Deserialize, Debug, Component, Reflect, Clone, Copy)]
 #[reflect(Component)]
