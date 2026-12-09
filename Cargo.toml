@@ -37,8 +37,8 @@ bevy = {
   ]
 }
 big_space = { git = "https://github.com/wesfly/big_space" }
-sad-chrono = "0.4.45"
-sad-chrono-tz = "0.10.4"
+sad-chrono = "0.5.2"
+sad-chrono-tz = "0.11.1"
 dashmap = "6.2.1"
 futures = "0.3.33"
 image = { version = "0.25.10", features = ["default-formats", "rayon", "webp"] }
